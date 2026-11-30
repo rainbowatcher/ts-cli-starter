@@ -52,7 +52,7 @@
         "cac": "^6.7.14"
     },
     "devDependencies": {
-        "@commitlint/config-conventional": "^21.2.4",
+        "@commitlint/config-conventional": "^21.3.0",
         "@rainbowatcher/eslint-config": "0.21.1",
         "@rainbowatcher/eslint-config-ignore": "0.21.1",
         "@rainbowatcher/eslint-config-js": "0.21.1",
@@ -60,16 +60,16 @@
         "@rainbowatcher/eslint-config-md": "0.21.1",
         "@rainbowatcher/eslint-config-prettier": "0.21.1",
         "@rainbowatcher/eslint-config-ts": "0.21.1",
-        "@types/node": "^24.19.2",
+        "@types/node": "^24.19.4",
         "bumpp": "^11.1.0",
-        "commitlint": "^21.2.4",
+        "commitlint": "^21.3.0",
         "conventional-changelog-cli": "^5.0.0",
         "eslint": "^9.39.5",
         "simple-git-hooks": "^2.14.0",
         "tsdown": "^0.23.7",
         "tsx": "^4.23.15",
         "typescript": "^5.9.3",
-        "vitest": "^5.1.1"
+        "vitest": "^5.1.2"
     },
     "simple-git-hooks": {
         "commit-msg": "npx commitlint --edit $1"
